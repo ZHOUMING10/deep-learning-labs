@@ -1,6 +1,6 @@
 # 深度学习实验（实验一 ~ 四）
 
-课程实验的代码与报告，基于 PyTorch。四个实验全部在 CPU 上运行（`--device` 的默认值是 `cpu`），不需要显卡。
+课程实验的代码与报告，基于 PyTorch。
 
 ## 目录
 
@@ -36,4 +36,4 @@ python lab4.py --model lstm --seq-len 24 --out ../results/l4_lstm24
 
 ## 环境
 
-Windows 11、Python 3.13.5、PyTorch（每次运行的 `config.json` 里记录了当时的版本号）、matplotlib。所有结果都在 `device=cpu` 下跑出。
+Windows 11、Python 3.13.5、PyTorch、matplotlib。
