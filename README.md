@@ -1,6 +1,6 @@
-# 深度学习实验（实验一、二）
+# 深度学习实验（实验一 ~ 四）
 
-课程实验的代码与报告，基于 PyTorch，全部在 CPU 上运行。
+课程实验的代码与报告，基于 PyTorch。四个实验全部在 CPU 上运行（`--device` 的默认值是 `cpu`），不需要显卡。
 
 ## 目录
 
@@ -8,11 +8,13 @@
 | --- | --- |
 | `lab01` | 张量基础操作、手写梯度下降与 autograd 两套线性回归 |
 | `lab02` | 多元线性回归与二分类逻辑回归 |
+| `lab03` | 鸢尾花全连接分类，MNIST / CIFAR-10 卷积分类 |
+| `lab04` | 字符级语言模型：RNN 与 LSTM、两种时间步长 |
 
 每个实验目录下：
 
-- `code/`：`lab1.py` / `lab2.py` 为按实验说明补全的脚本，`lab_utils.py` 提供数据生成、日志与绘图工具
-- `results/`：每次运行的输出，含 `config.json`、`history.csv`、`metrics.json` 及损失/准确率曲线
+- `code/`：`lab1.py` ~ `lab4.py` 为按实验说明补全的脚本，`lab_utils.py` 提供数据加载、训练循环、日志与绘图工具，`corpus.txt` 是实验四的语料
+- `results/`：每次正式运行的输出，含 `config.json`、`history.csv`、`metrics.json`、`predictions.csv` 及损失/准确率曲线；实验三、四另有混淆矩阵和困惑度对比图
 - `报告.docx` / `报告.pdf`：实验报告
 
 ## 运行
@@ -20,10 +22,18 @@
 ```bash
 cd lab01/code
 python lab1.py --out ../results/run1
+
+cd lab03/code
+python lab3.py --dataset mnist --out ../results/l3_mnist
+
+cd lab04/code
+python lab4.py --model lstm --seq-len 24 --out ../results/l4_lstm24
 ```
 
 `--out` 指定的目录必须不存在或为空，否则脚本会报 `FileExistsError`，避免覆盖上一次的结果。加 `--smoke` 只跑 3 个 epoch，用于快速验证环境。
 
+实验三、四的 MNIST、CIFAR-10 数据集不随仓库提供，首次运行前打开 `--download` 或手动放到 `code/data` 下。
+
 ## 环境
 
-Windows、Python 3.13.5、PyTorch 2.15.0+cpu，绘图用 matplotlib。没有使用 GPU。
+Windows 11、Python 3.13.5、PyTorch（每次运行的 `config.json` 里记录了当时的版本号）、matplotlib。所有结果都在 `device=cpu` 下跑出。
