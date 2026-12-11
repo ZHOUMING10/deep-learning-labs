@@ -37,3 +37,7 @@ python lab4.py --model lstm --seq-len 24 --out ../results/l4_lstm24
 ## 环境
 
 Windows 11、Python 3.13.5、PyTorch、matplotlib。
+
+## 另附：四六级备考工作台
+
+`extras/cet-workbench/` 下是一个与本课程无关的独立工具：单文件网页版的四六级备考工作台，双击 HTML 即可打开，不依赖本仓库的 Python 环境。功能与使用说明见该目录的 `README.md`。
