@@ -40,4 +40,4 @@ Windows 11、Python 3.13.5、PyTorch、matplotlib。
 
 ## 另附：四六级备考工作台
 
-`extras/cet-workbench/` 下是一个与本课程无关的独立工具：单文件网页版的四六级备考工作台，双击 HTML 即可打开，不依赖本仓库的 Python 环境。功能与使用说明见该目录的 `README.md`。
+`extras/cet-workbench/` 下是一个与本课程无关的独立工具：单文件网页版的四六级备考工作台，双击 [`extras/cet-workbench/四六级备考工作台.html`](extras/cet-workbench/四六级备考工作台.html) 即可打开，不依赖本仓库的 Python 环境。功能与使用说明见该目录的 `README.md`，设计与实现说明见 `实验介绍.md`。
