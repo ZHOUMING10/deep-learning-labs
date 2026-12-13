@@ -1,0 +1,2 @@
+# 单文件工作台按原始字节保存，避免 autocrlf 把 CRLF 改成 LF
+extras/cet-workbench/*.html -text -diff
