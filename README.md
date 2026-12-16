@@ -15,7 +15,7 @@
 
 - `code/`：`lab1.py` ~ `lab4.py` 为按实验说明补全的脚本，`lab_utils.py` 提供数据加载、训练循环、日志与绘图工具，`corpus.txt` 是实验四的语料
 - `results/`：每次正式运行的输出，含 `config.json`、`history.csv`、`metrics.json`、`predictions.csv` 及损失/准确率曲线；实验三、四另有混淆矩阵和困惑度对比图
-- `报告.docx` / `报告.pdf`：实验报告
+- `实验0X_<实验名>_报告.docx` / `.pdf`：实验报告，例如 `实验01_PyTorch基础与梯度下降比较_报告.pdf`
 
 ## 运行
 
